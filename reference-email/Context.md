@@ -4,7 +4,7 @@
 * **Source UI**: Always reference [Employee_Onboarding_Template.html](file:///c:/Users/Gyan/Desktop/Email_Template_Crusource/Employee_Onboarding_Template.html) (or any other latest UI template specified by the user) for layout, table structures, and design choices.
 * **Layout Structure**: 
   * White rounded card container (`border-radius: 16px`, border `1px solid #DDDDDD`) centered on a light-cream background (`#FFFAF5`).
-  * Header logo (`Crusource`) and a parallel `Login` text link placed *inside* the top header of the card.
+  * Header logo (`Crusource`) redirects to `https://crusource.com`. The parallel `Login` text link redirects to `https://crusource.com/login`. Both are placed *inside* the top header of the card.
   * Centered narrow CTA buttons (`width: 260px`, border-radius `8px`, background `#FF7700`).
   * Centered footer links and company address (`Bangalore, Karnataka, India, 560011`) placed *outside* the card, with a permanent `32px` spacer row separating card and footer on all devices.
 * **Global Typography (Inter)**: Use `Inter` font globally with fallbacks: `Inter, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif`.
@@ -29,6 +29,11 @@
   * *CTA*: Center-aligned, narrow width button reading "Log In to Crusource".
   * *Tabular Grid*: A rounded-border 2-column table (`100%` width, border-radius `8px`, `#DDDDDD` border color) listing Login Email and New Password.
   * *Disclaimer*: "This is an automated notification from Crusource. Please do not reply to this email."
+* **Department Created**: [Department_Created_Template.html](file:///c:/Users/Gyan/Desktop/Email_Template_Crusource/Department_Created_Template.html)
+  * *Trigger*: Sent when a new department is successfully created on Crusource.
+  * *CTA*: Center-aligned, narrow width button reading "View Department".
+  * *Tabular Grid*: A rounded-border 2-column table (`100%` width, border-radius `8px`, `#DDDDDD` border color) listing Department Name, Department Head, and Created By.
+  * *Disclaimer*: "This is an automated notification from Crusource. Please do not reply to this email."
 * **Announcement**: [Announcement_Template.html](file:///c:/Users/Gyan/Desktop/Email_Template_Crusource/Announcement_Template.html)
   * *Trigger*: Sent when a custom announcement or broadcast is shared with organization members.
   * *Callout Block*: Announcement content is wrapped inside an italicized quote box with a solid left border (`4px solid #FF7700`) and a soft tint background (`#FFF8F2`).
@@ -47,3 +52,9 @@
   1. Replicate the structural framework (header, cards, button alignment, mobile media query overrides, Bangalore footer).
   2. Implement the new copy and placeholders.
   3. Save the template in the root directory using an easy-to-understand, descriptive file naming convention.
+* **Header Redirection**:
+  * Logo Link: "Crusource" points to `https://crusource.com`
+  * Login Link: "Login" points to `https://crusource.com/login`
+* **Footer Location**:
+  * Centered office address: `Bangalore, Karnataka, India, 560011`
+  * Support Link: Only show the "Contact Support" text link (pointing to `mailto:support@seedicon.com`). Remove "Unsubscribe" and "Privacy Policy" links.
